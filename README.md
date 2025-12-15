@@ -1,4 +1,4 @@
-# MG Dynamic Navigation – Demo Project (UE5.6)
+# MG Dynamic Navigation – Demo Project (UE5.7)
 
 <img src="https://raw.githubusercontent.com/cem-akkaya/MGDynamicNavigation/refs/heads/master/Resources/Splash.jpg" alt="mgdn-demo" width="100%"/>
 
@@ -27,7 +27,7 @@ Feel free to contribute!
 1. Download or clone this repository.
 2. Right-click the `.uproject` → **Generate Project Files**.
 3. Build the project using Visual Studio or Rider.
-4. Open in Unreal Engine **5.6**.
+4. Open in Unreal Engine 
 5. Ensure **MG Dynamic Navigation** plugin is enabled.
 6. Open the demo map and **Play In Editor**.
 
@@ -93,15 +93,6 @@ The included level contains:
 <img src="Plugins/MGDynamicNavigation/Resources/Example5.gif" width="100%"/><br/>
 <b>Full Dynamic Navigation in Action with simple avoidance / re-pathing.</b>
 </p>
-
-
----
-
-## Requirements
-
-- Unreal Engine **5.6**
-- Windows or Linux
-- Visual Studio / Rider required for C++ build
 
 ---
 
